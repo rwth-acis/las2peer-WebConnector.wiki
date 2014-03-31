@@ -1,1 +1,1 @@
-asd
+Currently only [basic access authentication](http://en.wikipedia.org/wiki/Basic_access_authentication) is supported.
