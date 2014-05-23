@@ -5,3 +5,4 @@ On how to specify the mappings, see the [RESTMapper wiki](https://github.com/rwt
 
 * [How to create a RESTful service](https://github.com/rwth-acis/LAS2peer-WebConnector/wiki/Create-RESTful-Service)
 * [How to authenticate a request](https://github.com/rwth-acis/LAS2peer-WebConnector/wiki/Request-Authentication)
+* [How to enable SSL (HTTPS)](https://github.com/rwth-acis/LAS2peer-WebConnector/wiki/Enable-SSL)
