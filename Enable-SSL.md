@@ -36,13 +36,13 @@ Here comes the difference! You don't sign the certificate request yourself, but 
 
 ## Creating the Java key store
 
-You should now have a server.key file containing the private key and a server.pem file containing the certificate. The server.csr request file is no longer needed an can be deleted. In order to use the certificate with Java you have to generate a Java key store (jks).
+You should now have a server.key file containing the private key and a server.pem file containing the certificate. The server.csr request file is no longer needed and can be deleted. In order to use the certificate with Java you have to generate a Java key store (jks).
 
-First you have to pack the private key and certificate into a pkcs12 key store, because the Java key store can't import private key and certificate. Luckily the Java keytool can convert a pkcs12 key store into a Java key store.
+First you have to pack the private key and certificate into a pkcs12 key store, because the Java key store can't import private key and certificate. The Java keytool can convert a pkcs12 key store into a Java key store.
 
-Generate a pkcs12 key store with following command:
+Generate a pkcs12 key store with following commands:
 
-**openssl pkcs12 -export -in server.crt -inkey server.key -out server.p12 -name connector**
+**openssl pkcs12 -export -in server.pem -inkey server.key -out server.p12 -name connector**
 
 **keytool -importkeystore -destkeystore webconnector.jks -srckeystore server.p12 -srcstoretype PKCS12 -alias connector**
 
