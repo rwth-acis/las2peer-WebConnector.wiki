@@ -38,7 +38,7 @@ _The webconnector.csr request file is no longer needed and can be deleted._
 
 ## Creating the Java key store
 
-You should now have a server.key file containing the private key and a webconnector.pem file containing the certificate. In order to use the certificate with Java you have to generate a Java key store (jks).
+You should now have a webconnector.key file containing the private key and a webconnector.pem file containing the certificate. In order to use the certificate with Java you have to generate a Java key store (jks).
 
 First you have to pack the private key and certificate into a pkcs12 key store, because the Java key store can't import private key and certificate directly. The Java keytool can convert a pkcs12 key store into a Java key store.
 
